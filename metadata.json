@@ -1,0 +1,6 @@
+{
+  "name": "Blood GT — 3D Car Animation in Blood",
+  "description": "Photorealistic 3D sports car animation powered by an interactive Blood programming language runtime with algebraic effects, deep handlers, and live physics control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
